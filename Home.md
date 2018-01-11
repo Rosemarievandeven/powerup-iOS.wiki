@@ -1,2 +1,2 @@
-![Github example picture](https://www.google.nl/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjEv5nms9DYAhVCZ1AKHXspAS8QjRwIBw&url=https%3A%2F%2Fwww.pinterest.co.uk%2Fpup2002%2F&psig=AOvVaw3GR772g7cqNDLhM9_D2JPE&ust=1515777082452701)
+![Github example picture](https://i.pinimg.com/280x280_RS/02/24/b5/0224b5f6f1cbeeb011359ba026a28ac6.jpg)
 ## # **This is an example of the Github Wikis**
